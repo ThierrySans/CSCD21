@@ -102,41 +102,98 @@ The numeric marks of the projects and final exam will be used to compute a compo
 
 ## Submission and Grading Policy
 
-For each piece of work done for this class (either an assignment or the project), the student or the team will be required to submit the source code to Github. Only the version at the final commit will be graded.
+### Individual and team submissions
 
-For group work, the instructor reserves the right to assign different grades to each of the team members based on their individual contributions made to the team repository. 
+Each assignment and the final project will have a handout specifying which tasks are individual and which you may complete as a team. **Work independently unless the handout explicitly permits collaboration.** If a handout allows teamwork on the implementation but requires individual written answers, design and write those answers on your own.
 
-For your work to be graded, it must meet the minimum standards of a professional computer scientist. **All** files required to build the program must be committed to the repository, and the program must work. Last minute difficulties with git can easily be avoided by ensuring all files are added to the repository well before the deadline, and that you know how to commit them. **Your submission may receive a grade of 0, if we cannot get any part of it to work.** Each individual is responsible for submitting work
+Submit your source code and all required files to the designated Classroom 50 repository on Github. Only the final commit pushed by the applicable deadline will be graded. Check that a fresh checkout builds and runs. **Your submission may receive a mark of zero if the teaching staff cannot get any part of it to work.**
 
-No late submission will be accepted for the final project. However, each student will have 4 late days which may be spent in units of one day and that can spread into 3 homework. Beyond those grace days, no late submissions will be accepted for any course work, and no make-up assignments will be provided for missed/poorly completed work. It is your responsibility to ensure that all work is completed on time and to the best of your ability.
+Use your own GitHub account for your commits. For team submissions only, maintain a short `CONTRIBUTIONS.md` file describing each member's contributions and any work done together. Include design, pair programming, testing, debugging, and code review, even when only one person committed the changes. Before submitting, each member must review the shared work and confirm that the file accurately describes their contributions.
 
-If an emergency arises that prevents you from being able to complete any piece of work, or attend an exam, contact one of the instructors immediately. 
+### Individual assessment
 
-If a piece of work has been mis-marked or if you believe the rubric used to evaluate the work is not appropriate, you may request a re-mark. For a re-mark to succeed, you must clearly and concisely express what you believe was mis-marked. To request a re-mark, please contact your TA. Requests must be submitted *within 1 week* of the marks being returned.
+For individual work, you must be able to explain your solution, justify your design decisions, and independently modify and debug your code.
+
+For team work, you must understand the overall design, how the components interact, and why the team made its main design decisions. You must also be able to explain, modify, and debug the code you wrote or developed jointly.
+
+Team members normally receive the same mark for shared work. The instructor may assign different marks based on individual contributions and demonstrated understanding. The teaching staff will consider the contribution statement and repository history together. Commit counts alone do not determine your mark.
+
+For any assignment or the final project, the instructor may ask you to explain your work individually, walk through the code, or demonstrate a small change as part of the assessment.
+
+### Deadlines and re-mark requests
+
+Each student has **four late days** to use in whole-day increments across the three assignments. For an individual submission, late days come from your own balance. For a team submission, each late day uses one day from every member's balance. A team may use only as many days as the member with the fewest remaining days has available.
+
+**No late submissions are accepted for the final project.** Assignments submitted after the available late days have been used will not be accepted. No make-up work is offered for missed or poorly completed work.
+
+If an emergency prevents you from completing coursework or attending an exam, contact the instructor immediately.
+
+To request a re-mark, contact your TA **within one week** of receiving your mark. Identify the specific grading error or rubric criterion you are questioning and explain why you believe it should be reconsidered.
+
+## AI Policy
+
+You may use AI tools to help you understand blockchain concepts, development tools, and error messages. **Unless the handout explicitly permits it, you may not use AI to design your solution, generate code, or write any part of your submission.** This policy applies to individual and team work, including the final project.
+
+### Permitted uses
+
+You may ask AI tools to:
+
+- Explain consensus mechanisms, transaction validation, smart contracts, or the Ethereum Virtual Machine (EVM).
+- Explain documentation, Solidity syntax, compiler errors, transaction reverts, or test output.
+- Suggest debugging strategies, properties to check, or test ideas.
+- Review code you have written and ask questions that help you identify problems yourself.
+
+For example, you may ask “What does it mean when a transaction reverts?” or “How can I inspect the events emitted by a smart contract?”
+
+### Prohibited uses
+
+Unless the handout explicitly permits it, you may not use AI tools to:
+
+- Turn assignment requirements into a solution design, algorithm, or pseudocode.
+- Generate, complete, rewrite, or refactor code, including smart contracts, tests, and deployment scripts.
+- Identify a bug and supply the fix for you.
+- Draft written answers, reports, or explanations of your design.
+
+For example, you may not ask “Implement the block validation function for this assignment” or “Rewrite my contract so that it passes these tests.” Understanding or rewriting an AI-generated solution does not make it permissible.
+
+Disable AI autocomplete when working on code for which AI generation is prohibited. Conventional editor features such as variable and function name completion are permitted. Coding agents may provide the learning support described above in read-only mode. They may not generate or edit your solution unless the handout expressly allows it.
+
+### Exceptions and disclosure
+
+If a handout permits AI use for a specific task, that permission applies only to that task. Clearly identify any permitted AI-generated code in source comments, even if you modified it. Identify any permitted AI-generated text in the accompanying document. State which tool you used and what it produced. You remain responsible for checking and explaining everything you submit.
+
+If you are unsure whether a particular use is permitted, ask the teaching staff before using the tool.
 
 ## Academic Integrity
 
-You are expected to comply with the [Code of Behaviour on Academic Matters](http://www.governingcouncil.utoronto.ca/Assets/Governing+Council+Digital+Assets/Policies/PDF/ppjun011995.pdf). 
+You are expected to comply with the University's [Code of Behaviour on Academic Matters](https://governingcouncil.utoronto.ca/secretariat/policies/code-behaviour-academic-matters-0) and the AI Policy above.
 
-Assignment solutions must be prepared individually, except where an assignment handout allows working with a partner. Note that working with a partner may be restricted to just part of an assignment, such as programming task, whereas the rest of the assignment must be solved by an individual.
+### Collaboration and outside assistance
 
-You are fully responsible for the piece of work you submit in your name. For group work, you are fully responsible for the piece of work you submit to the team repository as your contribution to the group work. 
+You may discuss general course concepts, clarify requirements, and troubleshoot the development environment with other students. Beyond these discussions, the following rules apply:
 
-When the assignment handout allows you to use snippets of code from the web, you should cite the source in the source code. As a rule of thumb, any piece of code larger than 5 lines that has been copied and re-used as is or even slightly modified must be clearly referenced. However, any piece of code larger than 25 lines should not be re-used. 
+- **Individual tasks.** Work out your own design, write your own code and answers, and debug your own implementation. These rules apply even when you work with the same students on a team task elsewhere in the course.
+- **Team tasks.** You may design, implement, test, and debug the solution together within your assigned team. Do not exchange solution designs, code, or written answers with other teams.
 
-By default, you are not allowed to use any AI assistant to produce code or writeup unless specifically instructed in the assignment handout. When allowed, you must clearly referenced code generated with AI, even slightly modified, in your source code. You should be able to explain in details what this code does when you are asked by the course staff.
+Use the course discussion board or office hours for help with your solution. Share solution details only privately with the teaching staff or, for shared tasks, with your teammates. Apart from the AI uses permitted above, do not seek solution-specific assistance on external websites, in public forums, or in unauthorized private chats.
 
-You may discuss assignments with other students, for example to clarify the requirements of an assignment, to work through examples that help you understand the technology used for an assignment, or to learn how to configure your system to run a supporting piece of software used in an assignment. However, collaboration at the level of answering written questions or designing and writing code, is strictly forbidden. Written problems and programming assignments must be answered, designed and coded by you alone, using the text, your own notes, and other texts and Web sources as aids.
+Do not consult existing solutions to the assignments or final project. Do not publish your solutions, even after the course ends.
 
-Do not let other students look at your assignment solutions, since this can lead to copying. Remember you are in violation of the UTSC Academic Code whether you copy someone else's work or allow someone else to copy your work. These rules are meant to ensure that all students understand their solutions well enough to prepare the solutions themselves. If challenged you must be able to reproduce and explain your work.
+If a handout permits code snippets from the web, cite the source in a code comment for any snippet longer than five lines, even if you modify it. Do not reuse snippets longer than 25 lines. Citing a source does not authorize its use.
 
-You are not allowed to look at solutions available online and you are not allowed to make your solution publicly available online as well, even after the class term. 
+### Individual responsibility for team submissions
 
-You are not allowed to ask for help outside of the course Piazza. Asking for help anywhere else online or in private chat groups (unless the private group chat was setup between the group members of the same group project) will be considered as unauthorized help. 
+**A teammate's violation does not automatically make you responsible for that violation.** Your involvement will be considered individually, including what you knew or reasonably should have known and whether you helped commit or conceal the violation.
 
-The course staff reserves the right to use code and text analysis tools to compare your submission with others (including past/present submissions and others available online) to verify that no improper behavior has occurred.
+If you have reason to believe that a teammate's contribution violates course policy, contact the instructor privately as soon as possible, preferably before the deadline. If you discover the issue after submission, contact the instructor promptly. Explain what you observed. You do not need to investigate your teammate or prove that a violation occurred.
 
-Failure to comply with these guidelines is a serious academic offense. In past academic offense cases, the Associate Dean has imposed penalties for code violations that range from a mark of zero on plagiarized assignments to academic suspension from the University.
+### Assessment and suspected misconduct
+
+The teaching staff may use code and text analysis tools to compare submissions with current and past coursework and publicly available material. Suspected offences will be handled under the University's Code of Behaviour on Academic Matters.
+
+If a teammate's conduct prevents a fair assessment of your work, the instructor may assess your contributions separately through a code walkthrough or a limited individual task covering the affected learning objectives. This is an exception to the general rule on make-up work.
+
+Difficulty explaining your work may affect your individual mark under the grading criteria above. On its own, it does not establish academic misconduct.
 
 ## Accessibility Needs
 

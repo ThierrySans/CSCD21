@@ -1,62 +1,62 @@
 - week: Introduction
-  notes:
-      Introduction: 01/CSCD21-Introduction.pdf
+  # notes:
+  #     Introduction: 01/CSCD21-Introduction.pdf
 
 - week: Blockchains and Wallets
-  notes:
-      Blockchain : 02/CSCD21-Blockchain.pdf
-      Key Management: 02/CSCD21-KeyManagement.pdf
+  # notes:
+  #     Blockchain : 02/CSCD21-Blockchain.pdf
+  #     Key Management: 02/CSCD21-KeyManagement.pdf
       
 - week: Consensus Algorithms
-  notes:
-      Consensus: 03/CSCD21-Consensus.pdf
+  # notes:
+  #     Consensus: 03/CSCD21-Consensus.pdf
   readings:
       Consensus Mechanisms: https://ethereum.org/en/developers/docs/consensus-mechanisms/#:~:text=Ethereum%20uses%20a%20proof%2Dof,to%20capital%20locked%20by%20stakers.
 
 - week: Bitcoin
-  notes:
-      Bitcoin : 04/CSCD21-Bitcoin.pdf
+  # notes:
+  #     Bitcoin : 04/CSCD21-Bitcoin.pdf
   readings:
       Bitcoin A Peer-to-Peer Electronic Cash System: https://bitcoin.org/bitcoin.pdf
       Bitcoin Developers Guide: https://developer.bitcoin.org/reference/
       # "Tutorial: Using Bitcoin Wallets": https://docs.google.com/presentation/d/1a3SJrG8C6Wtq6Y_0NEPV3NHQCAk1fH73jv629JPFIDA/edit?usp=sharing
 
 - week: Smart Contract Basics
-  notes:
-      Smart Contracts basics: 05/CSCD21-Ethereum.pdf
+  # notes:
+  #     Smart Contracts basics: 05/CSCD21-Ethereum.pdf
   readings:
       # "Tutorial: Metamask, Faucets, ERC721 & ERC20": https://docs.google.com/presentation/d/1qRjB8CMseIbbsgjkMmQ4cXtpHgV4lxgTSoerK8Tcc94/edit?usp=sharing
       # "Tutorial: Code": https://github.com/lakhwani/CSCD21/tree/main/tutorial-3
 
-- week: Tokens
-  notes:
-      Fungible Tokens and NFTs: 06/CSCD21-Tokens.pdf
-
 - break: Reading Week
 
+- week: Tokens
+  # notes:
+  #     Fungible Tokens and NFTs: 06/CSCD21-Tokens.pdf
+
 - week: Privacy
-  notes:
-      Privacy: 07/CSCD21-Privacy.pdf
+  # notes:
+  #     Privacy: 07/CSCD21-Privacy.pdf
   
 - week: Scalability
-  notes:
-      Scalability: 08/CSCD21-Scaling.pdf
+  # notes:
+  #     Scalability: 08/CSCD21-Scaling.pdf
   
 - week: Security
   readings:
       Known Attacks: https://ethereum-contract-security-techniques-and-tips.readthedocs.io/en/latest/known_attacks/
       Smart Contract Auditing, Assembly, Security, and DeFi: https://github.com/Cyfrin/security-and-auditing-full-course-s23
       The Ethernaut: https://ethernaut.openzeppelin.com/
-  notes:
-      Security: 09/CSCD21-SmartContractSecurity.pdf
+  # notes:
+  #     Security: 09/CSCD21-SmartContractSecurity.pdf
 
-- week: DeFi (part 1)
-  notes:
-      DeFi: 10/CSCD21-DeFi.pdf
+- week: DeFi
+  # notes:
+  #     DeFi: 10/CSCD21-DeFi.pdf
   readings:
       # "Tutorial: Borrowing, Lending & AMMs": https://docs.google.com/presentation/d/1F93WIY2GRPCyRw6W6fhNtj9nOkYdnqZ48AkBBXfaaP8/edit#slide=id.g13bbb6e15e6_0_0  
 
-- week: DeFi (part 2)
+- week: Guest Lecture
 
 - week: Project Presentations 
 

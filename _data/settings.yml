@@ -1,36 +1,36 @@
 # Site settings
 ref: CSCD21
 title: Blockchains and Decentralized Applications
-edition: Winter 2025
+edition: Winter 2027
 description: "The course is meant to expose students to Web3 by covering the technical aspects of blockchain technologies and smart contracts. The course will have three learning outcomes. First, the students will learn how to build blockchains based on different consensus. Secondly, they will learn how to develop decentralized applications using smart contracts. Finally, they will learn about the current challenges of blockchain technologies such as scalability, interoperability and privacy. The course will be co-taught with David Liu, UTSC CS alumni and Founder of Uniblock and will feature guest speakers from the industry."
 website: https://thierrysans.me/CSCD21/
 github: https://github.com/ThierrySans/CSCD21
-piazza: https://piazza.com/utoronto.ca/winter2026/cscd21
+piazza: https://piazza.com/utoronto.ca/winter2027/cscd21
 
 instructor:
   name: Thierry Sans
   website: https://thierrysans.github.io/
   github: ThierrySans
-  hours: Tue 3-4 PM
-  location: IA 4124
+  hours: Tue 1-3 PM
+  location: IC-212
   contact: Piazza only (no email)
   name: Thierry Sans
 
 assistants:
-    - name: Kaiwei Zhang
-      contact: Piazza only
-      hours: Thu 4:00 - 5:00 PM
-      location: IA 3180 (CS Help Center)
+    # - name: Kaiwei Zhang
+    #   contact: Piazza only
+    #   hours: Thu 4:00 - 5:00 PM
+    #   location: IA 3180 (CS Help Center)
   
 timings:
     - section: Lecture
       time: Tue 13:00-15:00
       location: IA 2150A
     - section: TUT01
-      time: Thu 15:00-16:00
-      location: IA 2010
+      time: Thu 3-4 PM
+      location: IA-2060
     - section: TUT02
-      time: Thu 16:00-17:00
-      location: IC 404
+      time: Thu 4-5 PM
+      location: IA-2120
         
-first: 20260105
+first: 20270111
