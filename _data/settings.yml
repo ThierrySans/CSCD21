@@ -11,8 +11,8 @@ instructor:
   name: Thierry Sans
   website: https://thierrysans.github.io/
   github: ThierrySans
-  hours: Tue 1-3 PM
-  location: IC-212
+  hours: Tue 3-4 PM
+  location: IA-4124
   contact: Piazza only (no email)
   name: Thierry Sans
 
@@ -24,8 +24,8 @@ assistants:
   
 timings:
     - section: Lecture
-      time: Tue 13:00-15:00
-      location: IA 2150A
+      time: Tue 1-3 PM
+      location: IC-212
     - section: TUT01
       time: Thu 3-4 PM
       location: IA-2060
